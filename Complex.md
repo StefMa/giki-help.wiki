@@ -66,6 +66,7 @@ Some layouts require the files in `content` some others in `content/posts`.
 
 ## Examples
 Examples for a fully working Git repo can be found in the following locations:
+
 * [huo-fresh-wiki](https://gist.github.com/StefMa/09126e8b14b69dca7031d9e1c8c61663)
 * [elephant theme](https://gist.github.com/StefMa/7cb9f8374a51073a316829f7b97891dc)
 * [kraiklyn theme](https://gist.github.com/StefMa/9f9fd37f512daac6cf1445f4cbd026ec)
